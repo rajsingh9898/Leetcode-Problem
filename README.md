@@ -61,6 +61,7 @@
 | [0856-score-of-parentheses](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/1021-remove-outermost-parentheses) |
+| [1202-smallest-string-with-swaps](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/1202-smallest-string-with-swaps) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -127,6 +128,7 @@
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/0301-remove-invalid-parentheses) |
+| [1202-smallest-string-with-swaps](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/1267-count-servers-that-communicate) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -135,6 +137,7 @@
 | ------- |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/1352-product-of-the-last-k-numbers) |
@@ -179,6 +182,7 @@
 |  |
 | ------- |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/1202-smallest-string-with-swaps) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -205,6 +209,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/1357-apply-discount-every-n-orders) |
 | [2747-count-zero-request-servers](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -259,6 +264,7 @@
 |  |
 | ------- |
 | [0129-sum-root-to-leaf-numbers](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/0129-sum-root-to-leaf-numbers) |
+| [1202-smallest-string-with-swaps](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/1267-count-servers-that-communicate) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -277,6 +283,7 @@
 ## Union-Find
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/1267-count-servers-that-communicate) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
