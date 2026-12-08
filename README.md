@@ -155,6 +155,7 @@
 | [1882-process-tasks-using-servers](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/1882-process-tasks-using-servers) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/2097-valid-arrangement-of-pairs) |
+| [2256-minimum-average-difference](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/2256-minimum-average-difference) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/2747-count-zero-request-servers) |
@@ -373,6 +374,7 @@
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2256-minimum-average-difference](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/3364-minimum-positive-sum-subarray) |
 ## Two Pointers
 |  |
