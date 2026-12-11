@@ -76,6 +76,7 @@
 | [3863-minimum-operations-to-sort-a-string](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/3884-first-matching-character-from-both-ends) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+| [3983-subsequence-after-one-replacement](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -387,6 +388,7 @@
 | ------- |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/3983-subsequence-after-one-replacement) |
 ## Design
 |  |
 | ------- |
