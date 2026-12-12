@@ -125,6 +125,7 @@
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Backtracking
@@ -179,6 +180,7 @@
 | [3665-twisted-mirror-path-count](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/3693-climbing-stairs-ii) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -203,6 +205,7 @@
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3886-sum-of-sortable-integers](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/3886-sum-of-sortable-integers) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Heap (Priority Queue)
@@ -252,6 +255,7 @@
 | [2409-count-days-spent-together](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/2409-count-days-spent-together) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/3723-maximize-sum-of-squares-of-digits) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3886-sum-of-sortable-integers](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/3886-sum-of-sortable-integers) |
