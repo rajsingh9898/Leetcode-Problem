@@ -149,6 +149,7 @@
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/1254-number-of-closed-islands) |
@@ -263,6 +264,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/0672-bulb-switcher-ii) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -273,6 +275,7 @@
 | [0319-bulb-switcher](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0672-bulb-switcher-ii](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -308,6 +311,7 @@
 |  |
 | ------- |
 | [0129-sum-root-to-leaf-numbers](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/0129-sum-root-to-leaf-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/1254-number-of-closed-islands) |
