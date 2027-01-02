@@ -63,6 +63,7 @@
 | [1021-remove-outermost-parentheses](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/1021-remove-outermost-parentheses) |
 | [1202-smallest-string-with-swaps](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/1202-smallest-string-with-swaps) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -259,6 +260,7 @@
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/1357-apply-discount-every-n-orders) |
+| [1796-second-largest-digit-in-a-string](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/rajsingh9898/Leetcode-Problem/tree/master/2295-replace-elements-in-an-array) |
